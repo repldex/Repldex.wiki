@@ -11,13 +11,13 @@ roles (coming soon)
 
 ## different keys
 
-host: host is the host this is normally localhost or 127.0.0.1, or 0.0.0.0 on repl
+host: This is normally localhost or 127.0.0.1, or 0.0.0.0 on repl
 
-port: any port you want (port 80 needs sudo), on repl all ports will work, but on local hosting you probably want 8080 so the user doesn't have to specify the port
+port: Any port you want (port 80 needs sudo), on Repl.it all ports will work, but if you're locally hosting you probably want 8080 so the user doesn't have to specify the port
 
-dotenv: wether you want to load from the .env, this can be set to False on repl sonce it is done automatically, or if you set the env vars a different way you can leave this at False
+dotenv: Whether you want to use python-dotenv to load the environment variables. This isn't necessary on Repl.it, but is if you're hosting elsewhere.
 
-prefix: the bot prefix
+prefix: The prefix that goes before all the Discord commands
 
 ### coming soon
 roles (coming soon): wether to use local config files (in config/) for user roles or to store them on the db, this will take some extra setup time
