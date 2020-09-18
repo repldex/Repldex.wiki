@@ -6,6 +6,7 @@ host
 port
 dotenv
 prefix
+client_id
 roles (coming soon)
 ```
 
@@ -18,6 +19,8 @@ port: Any port you want (port 80 needs sudo), on Repl.it all ports will work, bu
 dotenv: Whether you want to use python-dotenv to load the environment variables. This isn't necessary on Repl.it, but is if you're hosting elsewhere.
 
 prefix: The prefix that goes before all the Discord commands
+
+client_id: The client ID of your discord app, this defaults to the repldex's normal client id, but to get discord auth working correctly you will want to se this
 
 ### coming soon
 roles (coming soon): wether to use local config files (in config/) for user roles or to store them on the db, this will take some extra setup time
