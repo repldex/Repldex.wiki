@@ -1,1 +1,1 @@
-See official repldex [here](https://repldex.com)
+See official repldex site [here](https://repldex.com) - Repldex discord invite (coming soon)
